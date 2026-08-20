@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# React
+node_modules/
+dist/
+
+# Chroma / generated data
+chroma_db/
+
+__pycache__/
+*.pyc
+.env
+
+data/uploads/*
+!data/uploads/.gitkeep
